@@ -61,12 +61,6 @@ return {
 		event = "VeryLazy",
 		opts = {},
 	},
-	{
-		"MysticalDevil/inlay-hints.nvim",
-		dependencies = { "neovim/nvim-lspconfig" },
-		event = "LspAttach",
-		config = true,
-	},
 	"nvim-lua/plenary.nvim",
 	"kyazdani42/nvim-web-devicons",
 	"tpope/vim-surround",

@@ -4,11 +4,16 @@ return {
 		opts = {
 			formatters_by_ft = {
 				lua = { "stylua" },
+				markdown = { "markdown_prettier" },
 				typescript = { "prettierd", "eslint_d" },
 				typescriptreact = { "prettierd", "eslint_d" },
 				cs = { "csharpier" },
 			},
 			formatters = {
+				markdown_prettier = {
+					inherit = "prettier",
+					prepend_args = { "--prose-wrap", "always", "--print-width", "100" },
+				},
 				csharpier = {
 					command = "csharpier",
 					args = { "format", "$FILENAME" },
